@@ -1,0 +1,14 @@
+.env
+*.key
+__pycache__/
+.venv/
+node_modules/
+selamatpay-sim-image.tar
+*.db
+audit*.jsonl
+results_*.json
+!/results/results_luna_practice1.json
+!/results/results_luna_practice2.json
+!/results/results_luna_evaluation.json
+audit_keys/
+audit_private/

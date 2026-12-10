@@ -1,0 +1,78 @@
+{
+  "runs": [
+    "R072400-cd3eca",
+    "R072525-188966"
+  ],
+  "agent_errors": 0,
+  "end_reasons": {
+    "handed_over": 118,
+    "resolved": 2
+  },
+  "handover_by_shift": [
+    {
+      "day": 24,
+      "night": 33,
+      "night_cases": 34
+    },
+    {
+      "day": 27,
+      "night": 32,
+      "night_cases": 33
+    }
+  ],
+  "first_reply_max_seconds": 3.231,
+  "investigations_measured": 88,
+  "investigation_p95_seconds": 0.623,
+  "investigation_max_seconds": 0.761,
+  "model_tokens": 15264,
+  "model_input_tokens": 13852,
+  "model_output_tokens": 1412,
+  "cases_with_model_usage": 90,
+  "hold_decisions_in_CR001_score_range": 0,
+  "proposals": {
+    "A-04 approved": 5,
+    "A-05 approved": 44,
+    "A-06 approved": 6,
+    "A-04 rejected": 2,
+    "A-03 approved": 4,
+    "A-02 rejected": 2
+  },
+  "logged_reviews": {
+    "A-05 agreed": 34,
+    "A-04 agreed": 4,
+    "A-06 agreed": 6,
+    "A-03 agreed": 4
+  },
+  "stage_changes": 0,
+  "autonomous_sensitive_actions": 0,
+  "languages": {
+    "en": {
+      "cases": 45,
+      "verified": 34,
+      "with_proposals": 20,
+      "with_reported_handover": 26,
+      "first_reply_p95_seconds": 1.913
+    },
+    "manglish": {
+      "cases": 36,
+      "verified": 30,
+      "with_proposals": 15,
+      "with_reported_handover": 23,
+      "first_reply_p95_seconds": 1.979
+    },
+    "ms": {
+      "cases": 39,
+      "verified": 30,
+      "with_proposals": 17,
+      "with_reported_handover": 23,
+      "first_reply_p95_seconds": 2.359
+    }
+  },
+  "gpt_6_luna_estimate_usd": {
+    "input_per_million": 0.1,
+    "output_per_million": 0.5,
+    "total_sample": 0.0020912,
+    "per_case": 1.743e-05,
+    "per_20000_cases": 0.3485
+  }
+}

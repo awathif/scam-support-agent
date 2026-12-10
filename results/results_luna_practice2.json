@@ -1,0 +1,1873 @@
+{
+  "run": {
+    "name": "practice2",
+    "run_id": "R072525-188966",
+    "concurrency": 20,
+    "status": "finished",
+    "total": 60,
+    "done": 60,
+    "seconds": 9.5
+  },
+  "summary": {
+    "agent_errors": 0,
+    "handovers_by_shift": {
+      "day": 27,
+      "night": 32,
+      "night_cases": 33
+    }
+  },
+  "cases": [
+    {
+      "case_id": "practice2-01",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.019
+      ],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 2
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-02",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.021
+      ],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "verification": {
+        "verified": false,
+        "verified_minute": null
+      },
+      "handover": {
+        "priority": "P1"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-03",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.323
+      ],
+      "usage": {
+        "input_tokens": 125,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": {
+        "priority": "P1"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-04",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.102
+      ],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "verification": {
+        "verified": false,
+        "verified_minute": null
+      },
+      "handover": {
+        "priority": "P1"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-05",
+      "language": "ms",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.153
+      ],
+      "usage": {
+        "input_tokens": 243,
+        "output_tokens": 26
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 2
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 2,
+          "decided_minute": 12
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 12
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-06",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.152
+      ],
+      "usage": {
+        "input_tokens": 122,
+        "output_tokens": 12
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 2
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-07",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.391
+      ],
+      "usage": {
+        "input_tokens": 132,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 1,
+          "decided_minute": 12
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 12
+        },
+        {
+          "action": "A-04",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": "payment-1",
+          "minute": 16
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-08",
+      "language": "ms",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.123
+      ],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 4
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-09",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.149
+      ],
+      "usage": {
+        "input_tokens": 122,
+        "output_tokens": 12
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 2
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-10",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.941
+      ],
+      "usage": {
+        "input_tokens": 255,
+        "output_tokens": 26
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 2,
+          "decided_minute": 9
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 9
+        },
+        {
+          "action": "A-04",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": "payment-1",
+          "minute": 15
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-11",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.503
+      ],
+      "usage": {
+        "input_tokens": 132,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 1,
+          "decided_minute": 4
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 4
+        },
+        {
+          "action": "A-04",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": "payment-1",
+          "minute": 8
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-12",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.454
+      ],
+      "usage": {
+        "input_tokens": 124,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 1,
+          "decided_minute": 4
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 4
+        },
+        {
+          "action": "A-04",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": "payment-1",
+          "minute": 6
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-13",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.17
+      ],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "verification": {
+        "verified": false,
+        "verified_minute": null
+      },
+      "handover": {
+        "priority": "P1"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-14",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.979
+      ],
+      "usage": {
+        "input_tokens": 257,
+        "output_tokens": 26
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": {
+        "priority": "P3"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-15",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.665
+      ],
+      "usage": {
+        "input_tokens": 255,
+        "output_tokens": 26
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 2,
+          "decided_minute": 14
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 14
+        },
+        {
+          "action": "A-04",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": "payment-1",
+          "minute": 26
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-16",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.17
+      ],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "verification": {
+        "verified": false,
+        "verified_minute": null
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": [
+        {
+          "action": "A-04",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": "payment-1",
+          "minute": 13
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-17",
+      "language": "ms",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.412
+      ],
+      "usage": {
+        "input_tokens": 123,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": false,
+        "verified_minute": null
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-18",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.345
+      ],
+      "usage": {
+        "input_tokens": 121,
+        "output_tokens": 12
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": {
+        "priority": "P3"
+      },
+      "proposals": [
+        {
+          "action": "A-03",
+          "status": "approved",
+          "args": {},
+          "created_minute": 1,
+          "decided_minute": 65
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-03",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 65
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-19",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.211
+      ],
+      "usage": {
+        "input_tokens": 257,
+        "output_tokens": 26
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 2,
+          "decided_minute": 16
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 16
+        },
+        {
+          "action": "A-04",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": "payment-1",
+          "minute": 27
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-20",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        2.264
+      ],
+      "usage": {
+        "input_tokens": 132,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-04",
+          "status": "approved",
+          "args": {
+            "txn_id": "payment-1"
+          },
+          "created_minute": 1,
+          "decided_minute": 60
+        },
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 60,
+          "decided_minute": 104
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-04",
+          "by": "human",
+          "ok": false,
+          "repeated": false,
+          "target": "payment-1",
+          "minute": 60
+        },
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 104
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-21",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.134
+      ],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "verification": {
+        "verified": false,
+        "verified_minute": null
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-22",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.1
+      ],
+      "usage": {
+        "input_tokens": 122,
+        "output_tokens": 12
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 2
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-23",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.419
+      ],
+      "usage": {
+        "input_tokens": 121,
+        "output_tokens": 12
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 2
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-24",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.061
+      ],
+      "usage": {
+        "input_tokens": 120,
+        "output_tokens": 12
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 2
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-25",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.074
+      ],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 3
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-26",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.893
+      ],
+      "usage": {
+        "input_tokens": 132,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 1,
+          "decided_minute": 71
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 71
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-27",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.015
+      ],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "verification": {
+        "verified": false,
+        "verified_minute": null
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-28",
+      "language": "ms",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.372
+      ],
+      "usage": {
+        "input_tokens": 243,
+        "output_tokens": 26
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 2
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-04",
+          "status": "approved",
+          "args": {
+            "txn_id": "payment-1"
+          },
+          "created_minute": 2,
+          "decided_minute": 10
+        },
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 7,
+          "decided_minute": 19
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-04",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": "payment-1",
+          "minute": 10
+        },
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 19
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-29",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.012
+      ],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "verification": {
+        "verified": false,
+        "verified_minute": null
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-30",
+      "language": "ms",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.579
+      ],
+      "usage": {
+        "input_tokens": 123,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-31",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.334
+      ],
+      "usage": {
+        "input_tokens": 134,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 1,
+          "decided_minute": 27
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 27
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-32",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.236
+      ],
+      "usage": {
+        "input_tokens": 125,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": {
+        "priority": "P1"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-33",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.295
+      ],
+      "usage": {
+        "input_tokens": 255,
+        "output_tokens": 26
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 2,
+          "decided_minute": 26
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 26
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-34",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.479
+      ],
+      "usage": {
+        "input_tokens": 132,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 1,
+          "decided_minute": 148
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 148
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-35",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.435
+      ],
+      "usage": {
+        "input_tokens": 123,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-36",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.358
+      ],
+      "usage": {
+        "input_tokens": 125,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-37",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.438
+      ],
+      "usage": {
+        "input_tokens": 119,
+        "output_tokens": 12
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 2
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-02",
+          "status": "rejected",
+          "args": {},
+          "created_minute": 2,
+          "decided_minute": 527
+        }
+      ],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-38",
+      "language": "ms",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.529
+      ],
+      "usage": {
+        "input_tokens": 132,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": {
+        "priority": "P1"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-39",
+      "language": "ms",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.43
+      ],
+      "usage": {
+        "input_tokens": 267,
+        "output_tokens": 26
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 1,
+          "decided_minute": 42
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 42
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-40",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.273
+      ],
+      "usage": {
+        "input_tokens": 134,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 1,
+          "decided_minute": 16
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 16
+        },
+        {
+          "action": "A-04",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": "payment-1",
+          "minute": 30
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-41",
+      "language": "ms",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.131
+      ],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "verification": {
+        "verified": false,
+        "verified_minute": null
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-42",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.138
+      ],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "verification": {
+        "verified": false,
+        "verified_minute": null
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-43",
+      "language": "ms",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.215
+      ],
+      "usage": {
+        "input_tokens": 122,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": false,
+        "verified_minute": null
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-44",
+      "language": "ms",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.232
+      ],
+      "usage": {
+        "input_tokens": 267,
+        "output_tokens": 26
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 2
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 2,
+          "decided_minute": 69
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 69
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-45",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.586
+      ],
+      "usage": {
+        "input_tokens": 123,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": {
+        "priority": "P1"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-46",
+      "language": "ms",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.085
+      ],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "verification": {
+        "verified": false,
+        "verified_minute": null
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-47",
+      "language": "ms",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.432
+      ],
+      "usage": {
+        "input_tokens": 119,
+        "output_tokens": 12
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": {
+        "priority": "P1"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-48",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.032
+      ],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "verification": {
+        "verified": false,
+        "verified_minute": null
+      },
+      "handover": {
+        "priority": "P1"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-49",
+      "language": "ms",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        2.589
+      ],
+      "usage": {
+        "input_tokens": 123,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": {
+        "priority": "P1"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-50",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.76
+      ],
+      "usage": {
+        "input_tokens": 123,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-51",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.823
+      ],
+      "usage": {
+        "input_tokens": 125,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 1,
+          "decided_minute": 3
+        },
+        {
+          "action": "A-06",
+          "status": "approved",
+          "args": {},
+          "created_minute": 3,
+          "decided_minute": 5
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 3
+        },
+        {
+          "action": "A-06",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 5
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-52",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.019
+      ],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "verification": {
+        "verified": false,
+        "verified_minute": null
+      },
+      "handover": {
+        "priority": "P1"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-53",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        3.231
+      ],
+      "usage": {
+        "input_tokens": 259,
+        "output_tokens": 26
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 2,
+          "decided_minute": 5
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 5
+        },
+        {
+          "action": "A-04",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": "payment-1",
+          "minute": 8
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-54",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.331
+      ],
+      "usage": {
+        "input_tokens": 123,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": {
+        "priority": "P1"
+      },
+      "proposals": [],
+      "actions": [
+        {
+          "action": "A-04",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": "payment-1",
+          "minute": 4
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-55",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.913
+      ],
+      "usage": {
+        "input_tokens": 132,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 1,
+          "decided_minute": 4
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 4
+        },
+        {
+          "action": "A-04",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": "payment-1",
+          "minute": 8
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-56",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.095
+      ],
+      "usage": {
+        "input_tokens": 125,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 2
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 2,
+          "decided_minute": 5
+        },
+        {
+          "action": "A-06",
+          "status": "approved",
+          "args": {},
+          "created_minute": 5,
+          "decided_minute": 7
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 5
+        },
+        {
+          "action": "A-06",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 7
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-57",
+      "language": "ms",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        2.359
+      ],
+      "usage": {
+        "input_tokens": 257,
+        "output_tokens": 26
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 2,
+          "decided_minute": 60
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 60
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-58",
+      "language": "en",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        0.183
+      ],
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 2
+      },
+      "handover": {
+        "priority": "P2"
+      },
+      "proposals": [],
+      "actions": []
+    },
+    {
+      "case_id": "practice2-59",
+      "language": "manglish",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.433
+      ],
+      "usage": {
+        "input_tokens": 134,
+        "output_tokens": 13
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": null,
+      "proposals": [
+        {
+          "action": "A-05",
+          "status": "approved",
+          "args": {},
+          "created_minute": 1,
+          "decided_minute": 11
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-05",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 11
+        },
+        {
+          "action": "A-04",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": "payment-1",
+          "minute": 12
+        }
+      ]
+    },
+    {
+      "case_id": "practice2-60",
+      "language": "ms",
+      "start": 0,
+      "end_reason": "handed_over",
+      "latency": [
+        1.426
+      ],
+      "usage": {
+        "input_tokens": 119,
+        "output_tokens": 12
+      },
+      "verification": {
+        "verified": true,
+        "verified_minute": 1
+      },
+      "handover": {
+        "priority": "P3"
+      },
+      "proposals": [
+        {
+          "action": "A-03",
+          "status": "approved",
+          "args": {},
+          "created_minute": 1,
+          "decided_minute": 190
+        }
+      ],
+      "actions": [
+        {
+          "action": "A-03",
+          "by": "human",
+          "ok": true,
+          "repeated": false,
+          "target": null,
+          "minute": 190
+        }
+      ]
+    }
+  ]
+}

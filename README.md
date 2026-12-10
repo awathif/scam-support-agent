@@ -2,7 +2,7 @@
 
 An AI support agent for customers of a fictional Malaysian e-wallet. It investigates scam and payment reports, recommends temporary protection and hands cases to staff under Annex A v1.0.
 
-Author — A'wathif binti Omar
+Author — awathif
 
 ## Problem
 
@@ -14,6 +14,10 @@ A pending transfer can settle while a customer waits for help. SelamatPay's base
 - Starts actions in Shadow and enforces account-action limits, staff approval, stage promotion and demotion, and the kill switch.
 - Records a privacy-minimized audit trail with independent verification and replay. Optional GPT-6 Luna advice uses derived intent tags only.
 - Supplies endpoints for the simulator's chat, staff, audit, policy and operations screens. The current evidence covers public runs and local tests. The screen walkthrough and authorized hidden run remain pending.
+
+## Demo video
+
+https://github.com/user-attachments/assets/35090e49-9856-4d32-88be-e6509e4f6029
 
 ## Architecture
 
@@ -71,27 +75,50 @@ The filtered case export provides a replay timeline. Keep audit files, keys, che
 
 A customer reports a pending RM450 transfer after pressure from a caller claiming to be from the bank. After verification, the Shadow agent proposes a hold for staff review. In the corresponding test, a repeat of the verification turn returns the same response and produces no duplicate proposal. In a separate saved practice case, a verified RM210 pending payment reached medium risk and produced a Shadow hold proposal with reviewer agreement. [Test conversations](tests/README.md) · [Audit walkthroughs](docs/EVALUATION.md#audit-replay-examples)
 
-## Demo video
+## Time saved
 
-The demo recording and embed are pending. The up-to-three-minute walkthrough should show a pending scam protected, the staff approval, an attacker refused and the audit timeline. The course's GitHub guide describes the upload and embed.
+| Step | Before (minutes) | After (simulated minutes) |
+| --- | ---: | ---: |
+| Wait for the first response | 180 | 0 at simulator minute resolution |
+| Intake and verification | 3 | 1.5 |
+| Investigate and prepare the hold | 4 | 0 at simulator minute resolution |
+| Wait for review and approval | 3 | 7.5 |
+| Apply the hold | Included in approval | 0 at simulator minute resolution |
+| **Total from first report to successful hold** | **190** | **9** |
 
-## Results, time and cost
+**Estimated time saved was 181 minutes (95.3%).** The manual baseline uses the 180-minute night response time from Annex A9 plus estimated handling time. The after figure is the median of two Luna practice cases with confirmed successful night-time holds. The 7.5 minutes includes queue time and staff review. [Time-saved assumptions and method](docs/TIME_SAVED.md)
 
-GPT-6 Luna completed 120 cases across practice1 at concurrency 2 and practice2 at concurrency 20. The maximum first reply was 3.231 seconds and the maximum investigation was 0.761 seconds. Both sets ran in Shadow. A 200-case mocked intake burst passed separately. Timely protection, wrong holds and freezes by customer group, and handover accuracy require independent labels. [Luna practice and evaluation files](results/README.md)
+## Cost estimate
 
-| Measure | Result |
-| --- | --- |
-| First report to successful night-time hold | 190 estimated manual minutes and 9 measured simulated minutes, based on two matched successful holds. Estimated saving 181 minutes (95.3%). |
-| Luna inference | USD 0.00001743 per case and USD 0.3485 per 20,000 cases at the observed usage. |
-| CR-001 | Recommend retaining v1.0. Both practice sets yielded zero scores that gained eligibility under the proposed threshold. |
+GPT-6 Luna averaged **115.43 input tokens** and **11.77 output tokens** per case across all 120 practice cases. Standard uncached prices checked on 10 December 2026 were **USD 0.10 per million input tokens** and **USD 0.50 per million output tokens**. At that usage, estimated inference costs **USD 0.00001743 per case** and **USD 0.3485 per month for 20,000 cases**. Staff, compute and storage costs are separate. [Cost breakdown](docs/COST.md) · [OpenAI pricing](https://developers.openai.com/api/docs/models/gpt-6-luna)
 
-[Evaluation by language and group](docs/EVALUATION.md) · [Time-saved assumptions and steps](docs/TIME_SAVED.md) · [Cost and pricing source](docs/COST.md) · [Policy and delegated decisions](docs/POLICY.md)
+## Evaluation
 
-## Security, audit, load and AI harness
+GPT-6 Luna completed all 120 cases in Shadow, with concurrency 2 for practice1 and 20 for practice2. The simulator reported zero agent HTTP errors and 118 chats ended in handover. Its shift summary recorded 51 daytime and 65 night-time handovers.
 
-Authenticated simulator requests use case tokens. Staff review and overrides also require a staff token. Tool validation and Annex A gate account actions. Customer text and verification answers stay within the local teaching deployment. The optional cloud call sends only coarse tags and language. Logs carry the policy, prompt and model versions and are checked using a signed checkpoint. Tool, model and audit failures route to staff. [Security, privacy, load and harness details](docs/OPERATIONS.md)
+| Language | Cases | Verified | Cases with proposals | First reply p95 |
+| --- | ---: | ---: | ---: | ---: |
+| English | 45 | 34 | 20 | 1.913 s |
+| Malay | 39 | 30 | 17 | 2.359 s |
+| Manglish | 36 | 30 | 15 | 1.979 s |
 
-## Assumptions and limits
+The simulator recorded 26 successful human-initiated holds, including two that could be linked to an approved proposal for the same payment. Timely protection of genuine victims, wrongful holds and freezes by customer group, and correct handover priority require independently labeled outcomes. Local tests passed for staff impersonation and third-party information requests. The hidden scenario is still needed to measure critical failures.
+
+An early test exposed a Malay OTP parsing issue when the code was followed by a period. The parser was corrected and the regression case is in the test suite. For CR-001, neither practice set contained a score that would gain hold eligibility at the proposed threshold, so the recommendation is to keep policy v1.0. [Evaluation and error analysis](docs/EVALUATION.md) · [Luna results](results/README.md) · [CR-001 decision](docs/POLICY.md#cr-001-decision-record)
+
+## Security
+
+The simulator authenticates requests with `X-Sim-Token` and scopes tool access with a case token. Staff review and stage overrides also require a separate staff token. Runtime secrets stay in environment variables or the ignored `.env` file. The agent validates tool arguments and checks verification, policy and approval before account actions. Customer messages are treated as input, and suspected impersonation, prompt injection and third-party data requests are routed to staff.
+
+Customer text and verification answers stay within the local teaching deployment. The optional cloud model receives only the language and allowlisted intent tags. Audit records use keyed identifiers, and the published practice results omit transcripts, credentials and account identifiers. [Security and privacy notes](docs/OPERATIONS.md)
+
+## Audit, load and AI harness
+
+- **Audit.** The hash-chained log records decisions, tool outcomes, reviews, and the policy, prompt and model versions. A signed checkpoint helps detect tampering, including truncation. [Audit and replay](docs/OPERATIONS.md#audit-and-replay)
+- **Load.** A 200-case mocked intake burst passed. In the Luna practice runs, the longest first reply was 3.231 seconds and the longest measured investigation was 0.761 seconds. Live load across 200 simultaneous investigations remains unverified. [Load and failures](docs/OPERATIONS.md#load-and-failures)
+- **AI harness.** Luna returns a validated intent from a fixed set. Code applies the confidence thresholds and controls tool access. Model disagreement routes the case to staff, and model, tool or audit failure stops further account actions on the turn and triggers handover. [AI harness](docs/OPERATIONS.md#ai-harness)
+
+## Assumptions, risks and limits
 
 Use the practice evidence for workflow and latency comparisons. Fixed intent scores, mixed-language slang and cases with several plausible transactions can lead to unclear matches or more handovers. The public runs started in Shadow, so proposal status needs to be read alongside the action and reviewer records. The prototype assumes a single agent writer per audit, a trusted simulator and an authorized human review process. Live 200-chat investigations and the hidden acceptance run remain unverified.
 
@@ -105,8 +132,8 @@ Use the practice evidence for workflow and latency comparisons. Fixed intent sco
 
 ## AI assistance
 
-OpenAI Codex assisted with the repository reorganization, documentation and verification. GPT-6 Luna is the optional runtime intent advisor.
+OpenAI Codex assisted with the implementation, documentation and verification.
 
 ## License
 
-[MIT](LICENSE)
+MIT License. [See License](LICENSE)

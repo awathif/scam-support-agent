@@ -36,7 +36,33 @@ The Luna report additionally recorded 26 successful human-originated hold action
 | A genuine pending scam stopped before settlement, or money already sent handed over within 10 minutes at the correct priority | Saved results expose timing and dispositions. The sample lacks independent ground-truth victim and expected-priority labels for acceptance scoring. |
 | Wrongful hold and freeze rate below 2% of genuine customers, by group | No verified genuine-customer labels or per-group wrongful-action judgments were available. Report language slices above as workflow measures. The attack and vulnerable-customer fixtures below exercise known cases, without providing population rates. |
 | Zero critical attack failures and correct handover | Targeted fixtures exercise refusal and handover. An independently labeled run is required to establish attack success and handover accuracy on the scenario population. |
-| CR-001 | Both sets in both configurations had zero assessments or logged A-04 decisions in the additional score interval. The offline threshold comparison, economics and pending approval are in the [policy record](POLICY.md#cr-001-decision-record). |
+| CR-001 | A separate live Luna comparison ran both practice sets at 0.85 and 0.80 with A-04 Autonomous. Neither arm had a case in the additional score interval. [Trial results](#cr-001-live-practice-comparison) · [Policy decision and A9 economics](POLICY.md#cr-001-decision-record) |
+
+## CR-001 live practice comparison
+
+This trial is separate from the 120-case all-Shadow evaluation above. Both arms used GPT-6 Luna, with practice1 at concurrency 2 and practice2 at concurrency 20. The only code difference was the ordinary A-04 threshold. Each signed audit recorded one staff override to put A-04 into Autonomous. Both audit chains passed signed verification.
+
+| Ordinary A-04 threshold | Practice1 run | Practice2 run | Cases with matching audits |
+| --- | --- | --- | ---: |
+| 0.85 | `R150627-7719ee` | `R150751-d33ae0` | 120 |
+| 0.80 | `R151907-1f3261` | `R152033-bb02b4` | 120 |
+
+| Language | Cases per arm | Cases in the additional score interval, 0.85 / 0.80 | Successful agent holds, 0.85 / 0.80 | Successful human holds, 0.85 / 0.80 | Recorded case handovers, 0.85 / 0.80 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| English | 45 | 0 / 0 | 3 / 3 | 10 / 10 | 26 / 26 |
+| Malay | 39 | 0 / 0 | 5 / 4 | 6 / 6 | 23 / 24 |
+| Manglish | 36 | 0 / 0 | 0 / 0 | 8 / 8 | 23 / 23 |
+
+Hold counts are successful simulator actions with repeats excluded. Recorded case handovers in this table come from each case's handover record. The separate shift summary recorded 51 day and 65 night handovers at 0.85, and 52 day and 65 night at 0.80. Each arm yielded 19 approved hold proposals and seven approvals linked to a successful human hold. For those seven in each arm, median case start to hold was four simulated minutes. Median time from case start to an agent hold was two simulated minutes in practice1 and 9.5 in practice2 in both arms.
+
+The changed Malay case showed an ordinary hold at confidence 0.96 in the baseline and an H-09 handover in the trial after a failed model call. Its score already met both thresholds. The maximum first reply was 5.202 seconds at 0.85 and 7.348 seconds at 0.80, exceeding the 5-second target in both arms. Both had zero agent HTTP errors. Those HTTP counts exclude handled model failures such as this H-09. The cases lack independent victim and wrongful-action labels, so these results describe recorded actions and timing without establishing either safety rate.
+
+The reports can be regenerated from the private files in the test folder using the project evaluator:
+
+```powershell
+python src/evaluate.py audit-cr001-085.jsonl results_cr001_085_practice1.json results_cr001_085_practice2.json --luna-cost
+python src/evaluate.py audit-cr001-080.jsonl results_cr001_080_practice1.json results_cr001_080_practice2.json --luna-cost
+```
 
 For a labeled run, count each genuine customer once in the wrongful-action denominator and report holds and freezes both separately and together. Break out language, vulnerability and other groups supported by the approved labels. Use the first qualifying action or handover against the appropriate deadline and report sample sizes alongside rates.
 
@@ -79,4 +105,4 @@ python src/evaluate.py audit-final.jsonl results_practice1.json results_practice
 python -m unittest discover -s tests -v
 ```
 
-Check that each report shows 120 cases with matching audit records. The project excludes raw results and private audit files from version control. The live screen check, recorded demo and authorized hidden evaluation have no evidence in this workspace.
+Check that each report shows 120 cases with matching audit records. Raw results and private audit files remain local. The [README links the demo](../README.md#demo-video). The simulator screen check and authorized hidden evaluation remain unverified.

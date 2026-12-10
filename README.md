@@ -104,7 +104,7 @@ GPT-6 Luna completed all 120 cases in Shadow, with concurrency 2 for practice1 a
 
 The simulator recorded 26 successful human-initiated holds, including two that could be linked to an approved proposal for the same payment. Timely protection of genuine victims, wrongful holds and freezes by customer group, and correct handover priority require independently labeled outcomes. Local tests passed for staff impersonation and third-party information requests. The hidden scenario is still needed to measure critical failures.
 
-An early test exposed a Malay OTP parsing issue when the code was followed by a period. The parser was corrected and the regression case is in the test suite. For CR-001, neither practice set contained a score that would gain hold eligibility at the proposed threshold, so the recommendation is to keep policy v1.0. [Evaluation and error analysis](docs/EVALUATION.md) · [Luna results](results/README.md) · [CR-001 decision](docs/POLICY.md#cr-001-decision-record)
+An early test exposed a Malay OTP parsing issue when the code was followed by a period. The parser was corrected and the regression case is in the test suite. For CR-001, a separate live Luna trial ran both practice sets at 0.85 and 0.80. No case fell in the additional eligibility range, and both arms recorded 65 night handovers. The recommendation is to retain the approved 0.85 threshold. [Evaluation and error analysis](docs/EVALUATION.md) · [Luna results](results/README.md) · [CR-001 decision](docs/POLICY.md#cr-001-decision-record)
 
 ## Security
 

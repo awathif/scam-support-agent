@@ -69,15 +69,19 @@ The local vulnerability and staff-impersonation scenarios support O1, O5 and O7.
 
 Annex E records the request from the Operations Manager on 8 December 2026. It proposes `0.80 ≤ confidence < 0.85` as the additional score range for A-04 independent execution, with the existing authority, amount, band and hold limits. All other thresholds are outside the request.
 
-The offline comparison uses Luna practice1 (concurrency 2), practice2 (concurrency 20) and their matching audit as its primary evidence. Under identical policy gates only a score in that interval could change the decision. The combined Luna runs had 88 assessments and 48 logged hold decisions, with zero candidates in the interval across English, Malay and Manglish. The local-only comparison produced the same counts. Luna recorded 51 day and 65 night handovers, with 67 night cases. The offline comparison projects zero changes to those counts from the observed scores. The runs were in Shadow and the counterfactual assumes the same evidence and turns. A full live 0.80 run, a calibrated classifier and independently labeled outcomes are needed to measure timely protection, wrongful holds and reviewer workload by shift and language under a deployable alternative. [Combined Luna evaluation](../results/results_luna_evaluation.json) · [Reproduction and measurement limits](EVALUATION.md)
+The live simulator comparison reran both public sets with GPT-6 Luna and A-04 set to Autonomous in the test agent. Practice1 used concurrency 2 and practice2 used concurrency 20 in both arms. Each arm completed 120 cases with matching audit records. The 0.80 variant changed only the threshold for ordinary A-04 execution. The emergency rule and the other thresholds retained their baseline values.
 
-| A9 component | 0.85 baseline | 0.80 counterfactual on captured scores |
+| Observed measure | 0.85 baseline | 0.80 trial |
 | --- | ---: | ---: |
-| 116 shift-recorded handovers at RM12 each, illustrative | RM1,392 | RM1,392 |
-| Incremental scam losses avoided at RM2,400 each | Reference | RM0 projected |
-| Incremental wrong holds at RM40 each | Reference | RM0 projected |
-| Incremental wrong freezes at RM150 each | Reference | RM0 projected |
+| Cases in the additional score interval | 0 | 0 |
+| Successful ordinary / emergency agent holds | 6 / 2 | 5 / 2 |
+| Successful human holds / freezes, excluding repeats | 24 / 43 | 24 / 43 |
+| Day / night handovers | 51 / 65 | 52 / 65 |
+| Median simulated minutes to a linked successful human hold, seven matches per arm | 4 | 4 |
+| Illustrative handover cost at RM12 per shift-recorded handover | RM1,392 | RM1,404 |
 
-Actual loss and wrongful-action cost totals require outcome labels. For a future sample with candidates, estimate the change in cost as RM40 times additional wrong holds, plus RM150 times additional wrong freezes, plus RM12 times the net change in human-handled cases, minus RM2,400 times additional scams stopped. Complaint tolerance is below 2% of genuine customers and the target for missed victims is below 10%. The current evidence shows no benefit from 0.80 on this classifier and leaves both safety rates unresolved.
+The one fewer agent hold and one extra daytime handover in the 0.80 arm came from a Malay practice1 case. In the baseline, the agent placed the hold at confidence 0.96. In the trial, the model call failed at that confidence and the agent took the H-09 handover path before assessment. Neither arm had a score in the additional interval, and night handovers stayed at 65. The RM12 difference is the cost proxy for the observed extra handover. [Run IDs, timings and language breakdown](EVALUATION.md#cr-001-live-practice-comparison)
+
+The available case outputs do not establish timely protection of genuine victims or identify wrongful holds and freezes. The A9 loss and complaint costs therefore remain unmeasured in both arms. A confirmed missed scam costs RM2,400 on average, a wrong hold costs RM40 and a wrong freeze costs RM150. The limits remain fewer than 2% wrongful actions among genuine customers and fewer than 10% of victims left unprotected within target. On the observed scores, 0.80 added no eligible action and demonstrated no benefit.
 
 The Head of Fraud Risk review and Chief Compliance Officer decision are pending. The developer recommendation is to reject activation. The machine-readable policy remains v1.0.

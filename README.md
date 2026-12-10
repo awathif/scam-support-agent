@@ -38,16 +38,23 @@ flowchart LR
 
 ## How to run
 
-Use Python 3.10+ and Docker Desktop. The Python code uses the standard library. Place the course's `simulator/` folder next to this repository and start it with `system_start.bat` on Windows or `bash system_start.command` on macOS. Use a second terminal from the root of this repository. On macOS, substitute `python3` if needed.
+Use Python 3.10+ and Docker Desktop. The Python code uses the standard library. Place the course's `simulator/` folder next to this repository.
 
-1. Copy `.env.example` to `.env` and copy the `SIM_TOKEN` from the simulator's own `.env`. Put your staff credential in `STAFF_TOKEN` if you plan to use staff-only endpoints. A blank `MODEL_API_KEY` selects local-only mode. Set `MODEL_API_KEY` and `MODEL_NAME=gpt-6-luna` to enable the advisor.
-2. Set `AGENT_HOST=0.0.0.0` when the simulator runs in Docker Desktop and needs to reach the agent on the host. Run the local tests and then start the agent.
+- **Windows (PowerShell)** — From the `simulator/` folder, run `.\system_start.bat`. You can also double-click the batch file in File Explorer.
+- **macOS (Terminal)** — From the `simulator/` folder, run `bash system_start.command`. Use `python3` for the Python commands below.
+
+Open a second terminal at the root of this repository. On Windows, use PowerShell for the commands below.
+
+1. If you do not have a `.env` file yet, run `Copy-Item .env.example .env` in PowerShell or `cp .env.example .env` on macOS. Set `SIM_TOKEN` to the value in the simulator's own `.env`. Set `STAFF_TOKEN` if you plan to use staff-only endpoints. A blank `MODEL_API_KEY` selects local-only mode. Set `MODEL_API_KEY` and `MODEL_NAME` to enable the advisor.
+2. Keep `AGENT_HOST=127.0.0.1` for the course setup on Windows or macOS with Docker Desktop. Run the local tests and then start the agent.
 
    ```powershell
    python -m unittest discover -s tests -v
    python src/agent.py
    ```
-3. Open the simulator Setup page at `http://localhost:8100/setup`. Set the agent address to `http://host.docker.internal:9000` and run the connection check. If you configure another `AGENT_PORT`, use the same port in the agent URL. Follow the simulator's student README for screen and practice controls.
+3. Open the simulator Setup page at `http://localhost:8100/setup`. Set the agent address to `http://host.docker.internal:9000` and run the connection check. If port 9000 is already used on your computer, set another `AGENT_PORT` in `.env` and use that port in the address.
+
+For the course setup on Linux, the simulator guide specifies `AGENT_HOST=0.0.0.0`. This binds the agent to all IPv4 interfaces. `AGENT_HOST` controls where the agent listens, while the URL in Setup tells the simulator where to connect.
 
 ### Public practice runs
 
